@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Agent Console</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="app">
+      <section class="chat-panel" aria-label="Chat panel">
+        <header class="panel-header">
+          <h1>Agent Chat</h1>
+          <p class="subtle">Mocked frontend, non-streaming JSON responses</p>
+        </header>
+
+        <div id="messages" class="messages" role="log" aria-live="polite"></div>
+
+        <form id="chat-form" class="composer">
+          <textarea
+            id="instructions"
+            rows="3"
+            placeholder="Send instructions to the agent..."
+            required
+          ></textarea>
+          <div class="composer-actions">
+            <button id="send-btn" type="submit">Send</button>
+          </div>
+        </form>
+      </section>
+
+      <aside class="debug-panel" aria-label="Agent activity debug panel">
+        <header class="panel-header">
+          <h2>Agent Activity</h2>
+          <span id="agent-status" class="status idle">Idle</span>
+        </header>
+
+        <div id="activity-feed" class="activity-feed"></div>
+      </aside>
+    </main>
+
+    <script type="module" src="dist/app.js"></script>
+  </body>
+</html>

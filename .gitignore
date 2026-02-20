@@ -1,0 +1,6 @@
+notes.md
+.env
+.venv/*
+**/__pychache__/*
+*.pyc
+backend/app/data/*.csv

@@ -1,0 +1,17 @@
+{
+  "name": "duvo",
+  "version": "1.0.0",
+  "description": "exercising bevore interview at duvo ",
+  "license": "ISC",
+  "author": "",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "build": "tsc",
+    "start": "python3 -m http.server 5173",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "devDependencies": {
+    "typescript": "^5.7.3"
+  }
+}
